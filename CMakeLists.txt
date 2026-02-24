@@ -50,7 +50,7 @@ include(GNUInstallDirs)
 include(CMakePackageConfigHelpers)
 include(CompilerSettings)
 include(FetchInitCPM)
-include(Dependencies)
+include(${CMAKE_CURRENT_LIST_DIR}/cmake/Dependencies.cmake)
 
 # Create VAMP C++ library
 add_library(vamp_cpp INTERFACE)
